@@ -12,7 +12,7 @@ All existing standalone repositories remain live at their original URLs so publi
 
 Sister hubs: [biology](https://github.com/rpinho/biology) · [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [earth](https://github.com/rpinho/earth) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [oss](https://github.com/rpinho/oss) · [aliens](https://github.com/rpinho/aliens)
 
-## Indexed Lean 4 Repositories (6 Releases)
+## Indexed Lean 4 Repositories (7 Releases)
 
 | Project | Summary | License | Repository |
 |---|---|---|---|
@@ -20,6 +20,7 @@ Sister hubs: [biology](https://github.com/rpinho/biology) · [math](https://gith
 | **Lean Math Bounty** | Formally verified Solana on-chain Math Bounty Vault for Tao's `C_100` unit-triangle-free problem, built in Lean 4 on `lean-svm` (1,393 theorems, 0 `sorry`, LiteSVM-tested). | MIT | [`lean-math-bounty`](https://github.com/rpinho/lean-math-bounty) |
 | **Lean Sealed Auction** | Formally verified Solana sealed-bid commit-reveal auction written in Lean 4 and compiled to sBPF v3 with `lean-svm` (1,187 theorems, 0 `sorry`, LiteSVM-tested). | MIT | [`lean-sealed-auction`](https://github.com/rpinho/lean-sealed-auction) |
 | **Claude Crypto Notes Audit** | Independent Lean 4 kernel replay and claim audit of `anthropics/crypto-notes` (223-note census plus executable witnesses). | Open repo | [`claude-crypto-notes`](https://github.com/rpinho/claude-crypto-notes) |
+| **Erdős #597 Books** | Lean-checked proof packets for Erdős Problem #597 (`omega_1^2 -> (omega_1*omega, K_{1,1,m})^2`, `K_4 - e` and `C_4`). | Open repo | [`erdos-597-books`](https://github.com/rpinho/erdos-597-books) |
 | **Projective Face-Magic Proof** | Lean 4 proof and exact verifier for Curran (2026) Conjecture 1 (`openproblems.space #715540053708`). | Open repo | [`openproblems-715540053708-projective-face-magic`](https://github.com/rpinho/openproblems-715540053708-projective-face-magic) |
 | **Secant Coloring Disproof** | Lean 4 disproof and exact certificates for Ghazal (2026) Problem 1 and Conjecture 1 (`openproblems.space #720240430905`). | Open repo | [`openproblems-720240430905-secant-coloring`](https://github.com/rpinho/openproblems-720240430905-secant-coloring) |
 
